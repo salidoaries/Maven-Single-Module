@@ -1,5 +1,0 @@
-com\tablemanager\service\TableService.class
-com\tablemanager\utility\FileUtility.class
-com\tablemanager\model\RowModel.class
-com\tablemanager\app\TableManagerApp.class
-com\tablemanager\model\CellModel.class
